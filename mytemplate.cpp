@@ -1,3 +1,4 @@
+// https://github.com/Usernamedayo/cp-template
 #ifndef ONLINE_JUDGE
 #define _GLIBCXX_DEBUG
 #endif
@@ -27,9 +28,8 @@ template<class T, class U = T> constexpr bool chmin(T& a, const U& b) { if (a > 
 int main() {
   ios_base::sync_with_stdio(false);
   cin.tie(nullptr);
-  cout << fixed << setprecision(20);
 
-
+  
 
   return 0;
 }
