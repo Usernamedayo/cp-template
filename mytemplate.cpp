@@ -26,7 +26,7 @@ template<class T, class U = T> constexpr bool chmin(T& a, const U& b) { if (a > 
 #define rall(x) (x).rbegin(), (x).rend()
 
 int main() {
-  ios_base::sync_with_stdio(false);
+  ios::sync_with_stdio(false);
   cin.tie(nullptr);
 
   
