@@ -9,6 +9,10 @@
 *.d
 .bin/
 
+# Python
+__pycache__/
+*.py[cod]
+
 # Editor settings
 .vscode/
 .idea/
